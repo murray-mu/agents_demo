@@ -1,0 +1,9 @@
+/target/
+
+# Rust build backups
+**/*.rs.bk
+
+# Editor and OS noise
+.DS_Store
+.idea/
+.vscode/
